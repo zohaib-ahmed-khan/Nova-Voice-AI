@@ -62,7 +62,7 @@ nova-voice-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/your-username/nova-voice-ai.git](https://github.com/your-username/nova-voice-ai.git)
+git clone [https://github.com/zohaib-ahmed-khan/Nova-Voice-AI.git](https://github.com/zohaib-ahmed-khan/Nova-Voice-AI.git)
 cd nova-voice-ai
 
 ```
